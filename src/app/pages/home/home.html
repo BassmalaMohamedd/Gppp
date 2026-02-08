@@ -1,0 +1,97 @@
+<div class="home-container">
+    <!-- Restored Hero Section with Yellow/Blue Gradient -->
+    <section class="hero-section">
+        <div class="hero-gradient-bg"></div>
+        <div
+            class="relative z-10 px-4 mx-auto max-w-screen-xl text-center flex flex-col items-center justify-center min-h-[90vh]">
+            <h1 class="hero-title animate-fade-in-up">
+                {{ 'Empowering Connection with' | translate }} <br>
+                <span class="gradient-text">{{ 'Arabic Sign Language' | translate }}</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up delay-200">
+                {{ 'ProjectSummary' | translate }}
+            </p>
+            <div
+                class="flex flex-col space-y-4 sm:flex-row sm:justify-center sm:space-y-0 animate-fade-in-up delay-400">
+                <a routerLink="/features" class="primary-btn">
+                    {{ 'Explore Features' | translate }}
+                    <svg class="w-5 h-5 ml-2 rtl:mr-2 rtl:-ml-1 rtl:rotate-180" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detailed Information Section -->
+    <section class="details-section">
+        <div class="max-w-screen-xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title">{{ 'HowItWorks' | translate }}</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Step 1 -->
+                <div class="detail-card animate-fade-in-up delay-100">
+                    <div class="icon-wrapper">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>{{ 'Step1' | translate }}</h3>
+                    <p>{{ 'Step1Desc' | translate }}</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="detail-card animate-fade-in-up delay-200">
+                    <div class="icon-wrapper secondary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>{{ 'Step2' | translate }}</h3>
+                    <p>{{ 'Step2Desc' | translate }}</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="detail-card animate-fade-in-up delay-300">
+                    <div class="icon-wrapper primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>{{ 'Step3' | translate }}</h3>
+                    <p>{{ 'Step3Desc' | translate }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaigns Teaser -->
+    <section class="campaign-teaser">
+        <div class="max-w-screen-xl mx-auto px-4 text-center">
+            <h2 class="section-title text-white">{{ 'Join Our' | translate }} <span class="text-primary">{{ 'Campaigns'
+                    | translate }}</span></h2>
+            <p class="teaser-text">
+                {{ 'AwarenessDescription' | translate }}
+            </p>
+            <a routerLink="/campaigns" class="secondary-btn">
+                {{ 'Join Event' | translate }}
+                <svg class="w-5 h-5 ml-2 rtl:mr-2 rtl:-ml-1 rtl:rotate-180" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3">
+                    </path>
+                </svg>
+            </a>
+        </div>
+    </section>
+</div>
